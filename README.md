@@ -6,13 +6,12 @@ Fixes, configs and tools from heavily modded setups, published so other players 
 
 ## Download
 
-Get it from **[the latest release](https://github.com/ResurexXxion/loveless-mod-fixes/releases/latest)**. The zip has its own README.
+Each zip has its own README.
 
 | Zip | Game | What's in it |
 |---|---|---|
-| `loveless-kcd2-merge-builder-1.0.1.zip` | Kingdom Come: Deliverance II | The merge builder. It finds files that several of your installed mods ship and merges them into one last-loading mod, on your PC. Windows program, no install. |
-
-The full KCD2 zip (merge builder, tuned `user.cfg`, key scheme, small fixes) is off for now. It comes back once it's repacked with the new merge builder.
+| [`loveless-mod-fixes-kcd2-all-1.1.1.zip`](https://github.com/ResurexXxion/loveless-mod-fixes/releases/tag/v1.1.1) | Kingdom Come: Deliverance II | The **merge builder**, a tuned `user.cfg`, a key scheme that ends the F-key clashes, small fixes, and experimental console scripts |
+| [`loveless-kcd2-merge-builder-1.0.1.zip`](https://github.com/ResurexXxion/loveless-mod-fixes/releases/tag/merge-builder-v1.0.1) | Kingdom Come: Deliverance II | The merge builder on its own. It finds files that several of your installed mods ship and merges them into one last-loading mod, on your PC. Windows program, no install. |
 
 More games are on the way. What changed in each version: [CHANGELOG.md](CHANGELOG.md).
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## KCD2 merge builder 1.0.1 (2026-12-26)
+
+- The merge builder is now an ordinary program folder instead of a single self-unpacking exe. 18 of 67 VirusTotal scanners flagged the old zip, mostly with generic names; the new one shows 0 of 68. What it does hasn't changed.
+- The two 1.1 zips were taken down, because both held the old exe.
+
 ## 1.1 (2026-12-20)
 
 - KCD2 merge builder now ships as a Windows program (`KCD2MergeBuilder.exe`). Python is no longer needed. `Build-Merge.bat` still works and runs it.
